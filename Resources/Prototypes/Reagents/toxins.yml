@@ -82,13 +82,13 @@
   - Medical
   metabolisms:
     Bloodstream:
-      metabolismRate: 0.4 # Gear: Raised metabolismRate from 0.25 to 0.4 to increase metabolism, lowering falling-asleep time. Nocturine value is 0.5.
+      metabolismRate: 0.4 # Gear: Lowering falling-asleep time. Nocturine is 0.5
       effects:
       # Starlight - SleepinessStatusEffect handles yawning and movement slowdown.
       - !type:ModifySleepiness # Starlight: ChloralHydrate can put someone to sleep, but not easily
         effectProto: StatusEffectSleepiness
         maximumSleepiness: 2m # Gear: Originally 60s, Noct is 5m.
-        time: 3 # Gear: Sleepiness added per metabolism cycle. Noct value is 4.75. Raised from 1.75 to 3.
+        time: 3 # Gear: Raised from 1.75, noct is 4.75
       - !type:HealthChange
         conditions:
         - !type:ReagentCondition
