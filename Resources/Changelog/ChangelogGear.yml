@@ -142,5 +142,12 @@ Entries:
   id: 5401
   time: '2026-12-11T20:27:13.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/54
+- author: Saver310
+  changes:
+  - message: Added "SOP Violation" lobby art.
+    type: Add
+  id: 5501
+  time: '2026-12-12T14:09:34.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/55
 Order: -1
 
