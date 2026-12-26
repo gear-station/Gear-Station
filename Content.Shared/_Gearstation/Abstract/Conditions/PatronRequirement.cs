@@ -1,5 +1,8 @@
 using Robust.Shared.Player;
+using Content.Shared.Preferences;
+using Robust.Shared.Prototypes;
 using Content.Shared._Starlight.Abstract.Conditions;
+using Robust.Shared.Utility;
 
 namespace Content.Shared._Gearstation.Abstract.Conditions;
 
@@ -8,15 +11,10 @@ namespace Content.Shared._Gearstation.Abstract.Conditions;
 /// </summary>
 public sealed partial class PatronRequirement : BaseRequirement
 {
-    public override string GetRequirementDescription()
+    public override bool Check(IEntityManager entManager, ICommonSession? player, IPrototypeManager protoManager,
+        HumanoidCharacterProfile? profile, IReadOnlyDictionary<string, TimeSpan>? playTimes, out FormattedMessage reason)
     {
-        base.GetRequirementDescription();
-        return Loc.GetString("requirements-patron");
-    }
-
-    public override bool Handle(ICommonSession user)
-    {
-        base.Handle(user);
-        return user.Channel.UserData.PatronTier is { };
+        reason = FormattedMessage.FromUnformatted(Loc.GetString("requirements-patron"));
+        return player != null && player.Channel.UserData.PatronTier is not null;
     }
 }

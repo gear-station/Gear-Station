@@ -1,6 +1,9 @@
 using Robust.Shared.Player;
+using Robust.Shared.Prototypes;
+using Content.Shared.Preferences;
 using Content.Shared._Starlight.Abstract.Conditions;
 using Content.Shared.Administration.Managers;
+using Robust.Shared.Utility;
 
 namespace Content.Shared._Gearstation.Abstract.Conditions;
 
@@ -16,22 +19,21 @@ public sealed partial class AdminTitleRequirement : BaseRequirement
     [DataField(required: true)]
     public List<string> Titles = new();
 
-    public override string GetRequirementDescription()
+    public override bool Check(IEntityManager entManager, ICommonSession? player, IPrototypeManager protoManager,
+        HumanoidCharacterProfile? profile, IReadOnlyDictionary<string, TimeSpan>? playTimes, out FormattedMessage reason)
     {
-        base.GetRequirementDescription();
-        return Loc.GetString("requirements-title", ("titles",String.Join(", ",Titles)));
-    }
+        reason = FormattedMessage.FromUnformatted(Loc.GetString("requirements-title", ("titles",String.Join(", ",Titles))));
+        if (_adminManager is null) // i hate you starlight
+        {
+            IoCManager.InjectDependencies(this);
+            if (_adminManager is null) return false;
+        }
 
-    public override bool Handle(ICommonSession user)
-    {
-        base.Handle(user);
+        if (player is null) { return false; }
+        var data = _adminManager.GetAdminData(player);
 
-        var data = _adminManager.GetAdminData(user);
-        if (data == null){ return false; }
+        var title = data?.Title ?? null;
 
-        var title = data.Title;
-        if (title == null) { return false; }
-
-        return Titles.Contains(title) || Titles.Contains(AnyTitles);
+        return title is not null && (Titles.Contains(title) || Titles.Contains(AnyTitles));
     }
 }

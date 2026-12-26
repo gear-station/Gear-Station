@@ -38,6 +38,7 @@
     - StarlightSecurityAmmoEmagStatic
     - !Remove SecurityAmmoStatic # SL disable in favor of prior three lines
     - PrescriptionHudModuleStatic
+    - SyndicateModularHudFramesStatic
 
 - type: !PartialOnly entity
   id: Protolathe
@@ -74,6 +75,7 @@
     - ScienceModularHudModules
     - ServiceModularHudModules
     - SecurityModularHudModules
+    - FarHorizonsSecurityVehiclePartsDynamic
     - CommandModularHudModules
     - MedicalModularHudModules
     emagStaticPacks:
@@ -84,6 +86,7 @@
     - !Remove SecurityEquipment
     - !Remove SecurityWeapons
     - PrescriptionHudModuleStatic
+    - SyndicateModularHudFramesStatic
 
 - type: !PartialOnly entity
   id: CircuitImprinter
@@ -124,6 +127,8 @@
     - StarlightMechEquipment
     - StarlightSecurityMechs
     - StarlightMechParts
+    - FarHorizonsVehicleBasicPartsDynamic # Far Horizons
+    - FarHorizonsVehicleBasicAdvancedDynamic # Far Horizons
   - type: EmagLatheRecipes
     emagStaticPacks:
     - StarlightSyndicateModules
@@ -174,6 +179,7 @@
     - !Remove SecurityWeapons
     - SecurityModularHudFrames
     - SecurityModularHudModules
+    - FarHorizonsSecurityVehiclePartsDynamic # Far Horizons
   - type: EmagLatheRecipes
     emagStaticPacks:
     - StarlightSyndicateModulesSecfab
@@ -181,6 +187,7 @@
     - StarlightSecurityAmmoEmagStatic
     - StarlightSecurityGrenadesEmag
     - PrescriptionHudModuleStatic
+    - SyndicateModularHudFramesStatic
   - type: StealTarget
     stealGroup: SecureTechFabCircuitboard
 
@@ -222,6 +229,7 @@
     - StarlightSecurityAmmoStatic
     - StarlightSyndicateAmmoStatic
     - PrescriptionHudModuleStatic
+    - SyndicateModularHudFramesStatic
     emagDynamicPacks:
     - SecurityCyberLimbs
     - SecurityImplants
@@ -239,6 +247,7 @@
   - type: EmagLatheRecipes
     emagStaticPacks:
     - PrescriptionHudModuleStatic
+    - SyndicateModularHudFramesStatic
 
 - type: !PartialOnly entity
   id: Biogenerator

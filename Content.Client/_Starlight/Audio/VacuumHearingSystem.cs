@@ -83,6 +83,11 @@ public sealed partial class VacuumHearingSystem : EntitySystem
 
     public float AmbienceOcclusionValue { get; private set; }
 
+    /// <summary>
+    /// Extra muffling of every world sound while the player's ears ring after a blast. Set by <see cref="ConcussionSystem"/>.
+    /// </summary>
+    public float ConcussionOcclusion { get; set; }
+
     public override void Initialize()
     {
         base.Initialize();
@@ -127,7 +132,8 @@ public sealed partial class VacuumHearingSystem : EntitySystem
 
         var ambienceVacuum = _listenerGrounded ? StructureOcclusion + AmbienceStructureOcclusion : SilentOcclusion;
         AmbienceOcclusionValue = (HelmetOcclusionValue > 0f ? AmbienceHelmetOcclusion : 0f)
-            + (ambienceVacuum * ListenerMuffleValue);
+            + (ambienceVacuum * ListenerMuffleValue)
+            + ConcussionOcclusion;
 
         _sourcesNext.Clear();
         _ambientParentsNext.Clear();
@@ -197,7 +203,7 @@ public sealed partial class VacuumHearingSystem : EntitySystem
 
         var air = distance * AirAbsorptionPerTile * (1f - vacuum);
 
-        return (walls + helmet + air + (vacuumOcclusion * vacuum)) * _cfg.GetCVar(GearCCVars.VacuumHearingMultiplier); // Gear - vacuum hearing slider
+        return ((walls + helmet + air + (vacuumOcclusion * vacuum)) * _cfg.GetCVar(GearCCVars.VacuumHearingMultiplier)) + ConcussionOcclusion; // Gear - vacuum hearing slider
     }
 
     private bool CarriesThroughStructure(SourceInfo? source)

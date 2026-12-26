@@ -171,6 +171,7 @@
   - SyndieCap
   - GreyFedoraA
   - SolidHeadband
+  - AssistantTacticalMaidHeadband
   - GreytideBizarreAdventures
   - BrimHat
   - FeatheredHat
@@ -227,6 +228,7 @@
   loadouts:
   - RoboticistWeldingGoggles
   - RoboticistDiagnosticsHud
+  - RoboticistDiagnosticGoggles
 
 - type: loadoutGroup
   id: RoboticistBackpack
@@ -302,6 +304,7 @@
   name: loadout-group-nanotrasenrepresentative-eyewear
   loadouts:
   - NanoTrasenRepresentativeGlasses
+  - NanoTrasenRepresentativeGlassesPrescription
   - NanoTrasenRepresentativeHud
   - NanoTrasenRepresentativeMonocle
 
@@ -336,14 +339,18 @@
   id: MagistrateEyewear
   name: loadout-group-magistrate-eyewear
   loadouts:
-  - MagistrateSecGlasses
-  - MagistrateSkillGlasses
+  - SecurityGlasses
+  - SecurityGlassesPrescription
+  - NanoTrasenRepresentativeGlasses
+  - NanoTrasenRepresentativeGlassesPrescription
 
 - type: loadoutGroup
   id: MagistrateNeck
   name: loadout-group-magistrate-neck
   minLimit: 0
   loadouts:
+    - MagistrateCloak
+    - MagistrateCeremonialCloak
     - MagistrateMantle
 
 - type: loadoutGroup
@@ -714,6 +721,36 @@
     - MiningSpecialistJumpskirt
 
 - type: loadoutGroup
+  id: MiningSpecialistOuterClothing
+  name: loadout-group-mining-specialist-outerclothing
+  loadouts:
+  - MiningSpecialistWintercoat
+
+- type: loadoutGroup
+  id: MiningSpecialistShoes
+  name: loadout-group-mining-specialist-shoes
+  minLimit: 0
+  defaultSelected: 1
+  loadouts:
+  - BlackShoes
+  - WinterBoots
+  - WorkBoots
+
+- type: loadoutGroup
+  id: MiningSpecialistBackpack
+  name: loadout-group-mining-specialist-backpack
+  loadouts:
+  - CargoTechnicianBackpack
+  - CargoTechnicianSatchel
+  - CargoTechnicianDuffel
+  - CommonBackpack
+  - CommonSatchel
+  - CommonDuffel
+  - LeatherSatchel
+  - StarBackpack
+  - StarSatchel
+
+- type: loadoutGroup
   id: MiningSpecialistPDA
   name: loadout-group-mining-id
   loadouts:
@@ -773,6 +810,8 @@
   - BotanistHead
   - BotanistBandana
   - ChefHead
+  - ServiceWorkerSolidHeadband
+  - ServiceWorkerTacticalMaidHeadband
 
 - type: loadoutGroup
   id: ServiceWorkerJumpsuit
@@ -1199,6 +1238,7 @@
   name: loadout-group-NanotrasenCareerTrainer-eyewear
   loadouts:
   - NanoTrasenRepresentativeGlasses
+  - NanoTrasenRepresentativeGlassesPrescription
   - NanoTrasenRepresentativeHud
 
 - type: loadoutGroup
@@ -1213,7 +1253,8 @@
   name: loadout-group-warden-neck
   minLimit: 0
   loadouts:
-  - ClothingNeckWarden
+  - ClothingNeckWardenCloak
+  - ClothingNeckWardenMantle
 
 - type: loadoutGroup
   id: SecurityGloves
@@ -1246,6 +1287,7 @@
   name: loadout-group-captain-eyewear
   loadouts:
   - CaptainGlasses
+  - CaptainGlassesPrescription
   - CaptainHud
 
 - type: loadoutGroup

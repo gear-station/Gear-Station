@@ -2,24 +2,26 @@
   id: GunnerySergeant
   name: job-name-gunnerysergeant
   description: job-description-gunnerysergeant
-  antagScalingSecurityWeight: 1
+  antagScalingSecurityWeight: 1.5
   playTimeTracker: JobGunnerySergeant
   requirements:
     - !type:RoleTimeRequirement
       role: JobSecurityOfficer
       time: 15h # Starlight
-    - !type:RoleTimeRequirement
-      role: JobDetective
-      time: 1h # Starlight-should know what what detectives atleast do
+# Gear-start - Role redo
+#    - !type:RoleTimeRequirement
+#      role: JobDetective
+#      time: 1h # Starlight-should know what what detectives atleast do
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 30h # Starlight-field leaders should have high sec experience
-    - !type:TraitsRequirement # Starlight
-      traits:
-        - Iterator
-        - Muted
-        - Blindness
-      inverted: true
+      time: 20h # Gear
+#    - !type:TraitsRequirement # Starlight
+#      traits:
+#        - Iterator
+#        - Muted
+#        - Blindness
+#      inverted: true
+# Gear-end - Role redo
   weight: 5
   startingGear: GunnerySergeantGear
   icon: "JobIconGunnerySergeant"

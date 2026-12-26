@@ -1,0 +1,42 @@
+- type: entity
+  name: bar mothroach
+  parent: MobMothroach
+  id: MobMothroachBar
+  description: This is the adorable by-product of multiple attempts at genetically mixing mothpeople with cockroaches. Strangely attracted to the scent of alcohol, blue for an amazing reason.
+  components:
+  - type: Sprite
+    sprite: _Gearstation/Mobs/Animals/mothroach/bar.rsi
+  - type: Clothing
+    sprite: _Gearstation/Mobs/Animals/mothroach/bar.rsi
+
+#random spawner - add variations to the list
+- type: entityTable
+  id: RandomMothroach
+  table: !type:GroupSelector
+    children:
+    - id: MobMothroach
+    - !type:GroupSelector
+      weight: 0.5
+      children:
+      - id: MobMothroachBar
+      - id: MobMothroachRosy
+      - id: MobMothroachDeathshead
+      - id: MobMothroachMechroach
+      - id: MobMothroachRainbow
+        weight: 0.01
+
+- type: entity
+  parent: MarkerBase
+  id: RandomMothroachSpawner
+  name: Mothroach Spawner
+  suffix: Random
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - sprite: Mobs/Animals/Insects/mothroach/mothroach.rsi
+      state: mothroach
+  - type: EntityTableSpawner
+    offset: 0.2
+    table: !type:NestedSelector
+      tableId: RandomMothroach

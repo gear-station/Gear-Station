@@ -281,6 +281,9 @@
   components:
   - type: EntityTableContainerFill
     containers:
-      entity_storage:
-        id: MobMothroach
-        amount: 4
+      # Gear-start - Random mothroaches
+      entity_storage: !type:NestedSelector
+        tableId: RandomMothroach
+        rolls: !type:ConstantNumberSelector
+          value: 4
+      # Gear-end

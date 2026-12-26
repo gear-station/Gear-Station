@@ -16,3 +16,14 @@
   title: lobby-state-background-grantdeafedauthor-title
   artist: lobby-state-background-grantdeafedauthor-artist
 
+- type: lobbyBackground
+  id: CarpCult
+  background: /Textures/_Gearstation/LobbyScreens/CarpCult.webp
+  title: lobby-state-background-carpcult-title
+  artist: lobby-state-background-carpcult-artist
+
+- type: lobbyBackground
+  id: Snipah
+  background: /Textures/_Gearstation/LobbyScreens/snipah.webp
+  title: lobby-state-background-snipah-title
+  artist: lobby-state-background-snipah-artist

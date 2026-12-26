@@ -156,6 +156,7 @@
   - type: StationEvent
     occursDuringRoundEnd: false
     globalAnnouncement: false
+    minimumPlayers: 10 # Gear
     weight: 20
     # The night shift system announces the lights going down and back up.
     duration: 1200

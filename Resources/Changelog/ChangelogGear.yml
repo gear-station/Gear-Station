@@ -91,5 +91,121 @@ Entries:
   id: 4401
   time: '2026-11-27T14:24:50.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/44
+- author: malyhob
+  changes:
+  - message: Disabled the Shit Station preset.
+    type: Remove
+  - message: The Night Shift event now only rolls when there is more than 10 players.
+    type: Tweak
+  id: 4701
+  time: '2026-12-01T18:33:40.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/47
+- author: malyhob
+  changes:
+  - message: Changed time requirements for Salvage roles.
+    type: Tweak
+  id: 4801
+  time: '2026-12-01T18:34:18.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/48
+- author: Raylative
+  changes:
+  - message: Lobby-Art "Carp-Cult"
+    type: Add
+  id: 4901
+  time: '2026-12-04T14:22:45.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/49
+- author: Saver310
+  changes:
+  - message: Fixed duplicate Dr. Gibb bottle for the soda dispenser.
+    type: Fix
+  id: 5101
+  time: '2026-12-06T18:33:13.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/51
+- author: malyhob
+  changes:
+  - message: The Captain's sabre can now pry.
+    type: Tweak
+  id: 5001
+  time: '2026-12-06T18:44:49.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/50
+- author: malyhob
+  changes:
+  - message: Massively increased Material Silo range.
+    type: Tweak
+  id: 5301
+  time: '2026-12-11T15:50:34.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/53
+- author: Saver310
+  changes:
+  - message: Fixed duplicate Dr. Gibb bottle for the soda dispenser.
+    type: Fix
+  id: 5401
+  time: '2026-12-11T20:27:13.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/54
+- author: Saver310
+  changes:
+  - message: Added "SOP Violation" lobby art.
+    type: Add
+  id: 5501
+  time: '2026-12-12T14:09:34.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/55
+- author: malyhob
+  changes:
+  - message: Paramedics no longer spawn mindshielded.
+    type: Tweak
+  id: 5701
+  time: '2026-12-19T22:16:20.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/57
+- author: malyhob
+  changes:
+  - message: Dragons can now go 10 minutes without placing a new rift.
+    type: Tweak
+  id: 5801
+  time: '2026-12-19T22:20:47.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/58
+- author: Saver310
+  changes:
+  - message: Added a new bar variant of the mothroach.
+    type: Add
+  id: 6001
+  time: '2026-12-23T19:50:44.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/60
+- author: malyhob
+  changes:
+  - message: The crew manifest screen has been visually improved.
+    type: Tweak
+  id: 6101
+  time: '2026-12-23T19:51:43.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/61
+- author: Saver310
+  changes:
+  - message: Added four new varieties of mothroach.
+    type: Add
+  id: 6201
+  time: '2026-12-24T16:38:21.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/62
+- author: '[DrsCat]'
+  changes:
+  - message: Game modes now roll better for lowpop.
+    type: Tweak
+  id: 6501
+  time: '2026-12-26T18:45:23.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/65
+- author: '[DrsCat]'
+  changes:
+  - message: Hours requirements lowered.
+    type: Tweak
+  - message: Min players needed for NT roles.
+    type: Add
+  id: 6301
+  time: '2026-12-26T19:01:29.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/63
+- author: Compilatron
+  changes:
+  - message: Added Frezon Station.
+    type: Add
+  id: 5601
+  time: '2026-12-26T19:15:29.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/56
 Order: -1
 

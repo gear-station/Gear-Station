@@ -19,9 +19,11 @@
   extendedAccess:
   - Chemistry
   - Surgery # Starlight BEGIN
-  special:
-    - !type:AddImplantSpecial
-      implants: [ MindShieldImplant ]  # Starlight END
+  # Gear-start - remove paramedic mindshield
+  #special:
+  #  - !type:AddImplantSpecial
+  #    implants: [ MindShieldImplant ]  # Starlight END
+  # Gear-end - remove paramedic mindshield
 
 - type: startingGear
   id: ParamedicGear

@@ -9,15 +9,19 @@
     - !type:DepartmentTimeRequirement
       department: Command
       time: 30h # Still less than Magistrate. You should be experienced with Command before you tell them how to do their jobs.
-    # Gear-start - whitelist
+    # Gear-start - Role redo
     #- !type:RolesRequirement
     #  proto: ExtRolesReq
     # Gear-end - whitelist
-    - !type:TraitsRequirement
-      traits:
-        - Iterator
-        - Muted
-      inverted: true
+# Gear_Start_Role_Redo
+    - !type:PopulationRequirement
+      requiredPopulation: 10
+#    - !type:TraitsRequirement
+#      traits:
+#        - Iterator
+#        - Muted
+#      inverted: true
+# Gear-end - Role redo
   startingGear: NanoTrasenRepresentativeGear
   icon: JobIconNanoTrasenRepresentative
   rules: job-rules-corporate-aligned

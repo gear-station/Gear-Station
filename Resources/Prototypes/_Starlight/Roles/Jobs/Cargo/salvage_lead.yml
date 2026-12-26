@@ -8,11 +8,8 @@
   supervisors: job-supervisors-guild
   requirements:
     - !type:DepartmentTimeRequirement
-      department: Command
-      time: 5h # 5 hours
-    - !type:RoleTimeRequirement
-      role: JobSalvageSpecialist
-      time: 18000 # 5 hours
+      department: ITG
+      time: 10h # Gear - change salvage time requirements
     # Gear-start - Population requirement
     - !type:PopulationRequirement
       requiredPopulation: 10

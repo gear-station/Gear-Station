@@ -7,19 +7,21 @@
   - !type:RoleTimeRequirement
     role: JobScientist
     time: 5h # Starlight
-  - !type:RoleTimeRequirement
-    role: JobRoboticist
-    time: 5h # Starlight
+# Gear-start - Role redo
+#  - !type:RoleTimeRequirement
+#    role: JobRoboticist
+#    time: 5h # Starlight
   - !type:DepartmentTimeRequirement
     department: Science
     time: 10h # Starlight
   - !type:OverallPlaytimeRequirement
     time: 20h # Starlight
-  - !type:TraitsRequirement # Starlight
-    traits:
-      - Iterator
-      - Muted
-    inverted: true
+#  - !type:TraitsRequirement # Starlight
+#    traits:
+#      - Iterator
+#      - Muted
+#    inverted: true
+# Gear-end - Role redo
   weight: 10
   startingGear: ResearchDirectorGear
   icon: "JobIconResearchDirector"

@@ -258,7 +258,7 @@
 
 - type: randomHumanoidSettings
   id: VisitorParamedic
-  parent: [ EventHumanoidMindShielded, VisitorMedical ] # Starlight: Don't forget mindshield
+  parent: VisitorMedical # Gear - remove paramedic mindshield
   components:
     - type: GhostRole
       name: job-name-paramedic

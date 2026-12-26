@@ -1,0 +1,62 @@
+- type: entity
+  parent: MobMothroach
+  id: MobMothroachRosy
+  suffix: Rosy
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Mobs/Animals/mothroach/rosy.rsi
+  - type: Clothing
+    sprite: _Moffstation/Mobs/Animals/mothroach/rosy.rsi
+
+- type: entity
+  parent: MobMothroach
+  id: MobMothroachDeathshead
+  suffix: Deathshead
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Mobs/Animals/mothroach/deathshead.rsi
+  - type: Clothing
+    sprite: _Moffstation/Mobs/Animals/mothroach/deathshead.rsi
+
+- type: entity
+  parent: MobMothroach
+  id: MobMothroachMechroach
+  suffix: Mechroach
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Mobs/Animals/mothroach/mechroach.rsi
+  - type: Clothing
+    sprite: _Moffstation/Mobs/Animals/mothroach/mechroach.rsi
+  - type: TypingIndicator
+    proto: robot
+  - type: Speech
+    speechVerb: Robotic
+    speechSounds: Pai
+
+- type: entity
+  parent: MobMothroach
+  id: MobMothroachRainbow
+  suffix: Rainbow
+  components:
+  - type: Sprite
+    sprite: _Moffstation/Mobs/Animals/mothroach/rainbow.rsi
+  - type: Clothing
+    clothingVisuals:
+      head:
+      - state: 0-equipped-HELMET
+        shader: unshaded
+    sprite: _Moffstation/Mobs/Animals/mothroach/rainbow.rsi
+  - type: PointLight
+    radius: 1.5
+    energy: 2
+  - type: RgbLightController
+    layers: [ 0 ]
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        shader: unshaded
+      right:
+      - state: inhand-right
+        shader: unshaded
+

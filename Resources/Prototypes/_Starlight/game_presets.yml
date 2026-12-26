@@ -7,12 +7,13 @@
     - eventdiet
   name: eventlight-title
   description: eventlight-description
-  minPlayers: 5
+  minPlayers: 1 # Gear - lowpop gamemodes
   showInVote: false
   rules:
     - SpaceTrafficControlEventScheduler
     - ThiefGamerule
     - BasicRoundstartVariation
+    - XenoDemocracy
 
 - type: gamePreset
   id: SubXenoborgs
@@ -30,8 +31,10 @@
   - SubGamemodesRuleNoXenoborg # No two motherships. Allows wizards to spawn on Xenoborgs. Space is dangerous, yo.
   - BasicStationEventScheduler
   - MeteorSwarmScheduler
+  - WireCutScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
+  - XenoDemocracy
 
 - type: gamePreset
   id: ShitStation
@@ -49,12 +52,14 @@
     - BasicStationEventScheduler
     - BasicStationEventScheduler # More events without ramping events. What could go wrong?
     - MeteorSwarmMildScheduler
+    - WireCutScheduler
     - SubGamemodesRule
     - BasicRoundstartVariation
     - BasicRoundstartVariation
     - BasicRoundstartVariation
     - BasicRoundstartVariation
     - BasicRoundstartVariation
+    - XenoDemocracy
 
 - type: gamePreset
   id: Vampire
@@ -66,13 +71,15 @@
   name: vampire-gamemode-title
   description: vampire-gamemode-description
   showInVote: True
-  minPlayers: 20
+  minPlayers: 10 # Gear - lowpop gamemodes
   rules:
   - Vampire
   - SubGamemodesRuleNoVampires
   - BasicStationEventScheduler
   - MeteorSwarmScheduler
+  - WireCutScheduler
   - BasicRoundstartVariation
+  - XenoDemocracy
 
 - type: gamePreset
   id: Changeling
@@ -83,13 +90,15 @@
   name: changeling-gamemode-title
   description: changeling-gamemode-description
   showInVote: false
-  minPlayers: 20
+  minPlayers: 15 # Gear - lowpop gamemodes
   rules:
     - SLChangeling
     - SLChangelingLess
     - SubGamemodesRuleNoChangelings
     - BasicStationEventScheduler
+    - WireCutScheduler
     - BasicRoundstartVariation
+    - XenoDemocracy
 
 - type: gamePreset
   id: Traitorling
@@ -99,13 +108,15 @@
   name: traitorling-title
   description: traitorling-description
   showInVote: true
-  minPlayers: 20
+  minPlayers: 15 # Gear - lowpop gamemodes
   rules:
     - SLChangeling
     - Traitor
     - SubGamemodesRuleNoChangelings
     - BasicStationEventScheduler
+    - WireCutScheduler
     - BasicRoundstartVariation
+    - XenoDemocracy
 
 - type: gamePreset
   id: Vamptraitorling
@@ -119,14 +130,16 @@
   name: vamptraitorling-title
   description: vamptraitorling-description
   showInVote: true
-  minPlayers: 25
+  minPlayers: 20 # Gear - lowpop gamemodes
   rules:
     - SLChangelingLess
     - TraitorLess
     - VampireLess
     - SubGamemodesRuleVampTraitorLing
     - BasicStationEventScheduler
+    - WireCutScheduler
     - BasicRoundstartVariation
+    - XenoDemocracy
 
 - type: gamePreset
   id: AlmostAllAtOnce
@@ -136,16 +149,17 @@
   - allnt
   - allexceptroundenders
   name: all-at-once-except-zombieteors-title
-  minPlayers: 60
+  minPlayers: 45 # Gear - lowpop gamemodes
   description: all-at-once-except-zombieteors-description
   showInVote: false
   rules:
     - Nukeops
     - Traitor
     - Revolutionary
-    - WizardDuel
-    #- Xenoborgs
+    - Xenoborgs
+    - SubWizard
     - RampingStationEventScheduler
+    - WireCutScheduler
     - SLChangeling
     - SpaceTrafficControlEventScheduler
     - BasicRoundstartVariation
@@ -153,10 +167,10 @@
     - ShitStationEventScheduler
     - Vampire
     - SiliconLiberation
-    - SubBrighteye
     - ThiefGamerule
     - BloodBound
     - CosmicCult
+    - XenoDemocracy
     - Devil
 
 - type: gamePreset
@@ -170,18 +184,18 @@
   name: aller-at-once-except-zombieteors-title
   description: aller-at-once-except-zombieteors-description
   showInVote: false #Please god dont do this
-  minPlayers: 60
+  minPlayers: 45 # Gear - lowpop gamemodes
   rules:
     - Nukeops
     - Traitor
     - Revolutionary
-    - SubWizard # Well, you did say *Aller* at once.
-    - WizardDuel # Well, you did say *Aller* at once.
-    #- Xenoborgs
+    - SubWizard
+    - Xenoborgs
     - BasicStationEventScheduler
     - BasicStationEventScheduler
     - ShitStationEventScheduler
     - MeteorSwarmScheduler # Meteor mild isn't included in almost aller because in theory the idea is to have a round last more than 10 minutes.
+    - WireCutScheduler
     - RampingStationEventScheduler
     - SpaceTrafficControlEventScheduler
     - SpaceTrafficControlFriendlyEventScheduler
@@ -193,7 +207,6 @@
     - SLChangeling
     - Vampire
     - SiliconLiberation
-    - SubBrighteye
     - ThiefGamerule
     - LoneOpsSpawn
     - RailroadingTerminator
@@ -201,6 +214,7 @@
     - Devil
     - BloodBound
     - CosmicCult
+    - XenoDemocracy
 
 - type: gamePreset
   id: CosmicCult
@@ -208,12 +222,13 @@
     - cosmic
   name: cosmiccult-title
   description: cosmiccult-description
-  minPlayers: 20
+  minPlayers: 15 # Gear - lowpop gamemodes
   showInVote: true
   rules:
     - CosmicCult
     - SubGamemodesRuleConversion
     - MeteorSwarmScheduler
+    - WireCutScheduler
     - SpaceTrafficControlEventScheduler
     - BasicRoundstartVariation
     - BasicStationEventScheduler
@@ -229,15 +244,17 @@
   name: terrorspiders-gamemode-title
   description: terrorspiders-gamemode-description
   showInVote: True
-  minPlayers: 50
+  minPlayers: 35 # Gear - lowpop gamemodes
   rules:
   - TerrorSpidersSpawn
   - SubGamemodesRuleNoChangelings
   - BasicStationEventScheduler
   - MeteorSwarmScheduler
+  - WireCutScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
   - RailroadingMinor # 🌟Starlight🌟
+  - XenoDemocracy
 
 - type: gamePreset
   id: DynamicLP
@@ -248,10 +265,11 @@
   name: dynamic-title
   showInVote: false # admin-only for now until we fix some bugs
   description: dynamic-description
-  minPlayers: 20
+  minPlayers: 1 # Gear - lowpop gamemodes
   voteCooldown: 0 # This one actually can roll back to back.
   rules:
   - SLDynamicRuleLP
   - SpaceTrafficControlEventScheduler # No event/meteor schedulers, since we handle that in dynamic too.
   - BasicRoundstartVariation
   - RailroadingMinor
+  - XenoDemocracy

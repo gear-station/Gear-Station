@@ -73,6 +73,13 @@
   components:
   - type: Sprite
     sprite: Objects/Weapons/Melee/captain_sabre.rsi
+  - type: Tool
+    qualities:
+    - Prying
+    - Slicing
+  - type: Prying
+    useSoundOnDoafter: /Audio/_Starlight/Machines/airlock_pry.ogg
+    playSoundOnDoafter: true
   - type: MeleeWeapon
     attackRate: 1.5
     damage:

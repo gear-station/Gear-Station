@@ -37,7 +37,7 @@ namespace Content.Server.Dragon
         /// Maximum time the dragon can go without spawning a rift before they die.
         /// </summary>
         [DataField]
-        public float RiftMaxAccumulator = 300f;
+        public float RiftMaxAccumulator = 600f;
 
         [DataField]
         public EntProtoId SpawnRiftAction = "ActionSpawnRift";
