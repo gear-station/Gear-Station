@@ -4,22 +4,24 @@
   description: job-description-ce
   playTimeTracker: JobChiefEngineer
   requirements:
+# Gear-start - Role redo
     - !type:RoleTimeRequirement
       role: JobAtmosphericTechnician
-      time: 5h # Starlight
-    - !type:RoleTimeRequirement
-      role: JobStationEngineer
-      time: 5h # Starlight
+      time: 10h # Starlight
+#    - !type:RoleTimeRequirement
+#      role: JobStationEngineer
+#      time: 5h # Starlight
     - !type:DepartmentTimeRequirement
       department: Engineering
-      time: 10h # Starlight
+      time: 15h # Gear - Role redo
     - !type:OverallPlaytimeRequirement
-      time: 20h # Zirco
-    - !type:TraitsRequirement # Starlight
-      traits:
-        - Iterator
-        - Muted
-      inverted: true
+      time: 20h # Gear - Role redo
+#    - !type:TraitsRequirement # Starlight
+#      traits:
+#        - Iterator
+#        - Muted
+#      inverted: true
+# Gear-end - Role redo
   weight: 10
   startingGear: ChiefEngineerGear
   icon: "JobIconChiefEngineer"

@@ -9,19 +9,21 @@
     time: 30h
   - !type:DepartmentTimeRequirement
     department: Security
-    time: 10h
-  - !type:DepartmentTimeRequirement
-    department: Science
-    time: 10h
-  - !type:DepartmentTimeRequirement
-    department: Engineering
-    time: 10h
-  - !type:DepartmentTimeRequirement
-    department: Medical
-    time: 10h
-  - !type:DepartmentTimeRequirement
-    department: Civilian
-    time: 10h
+    time: 20h # Gear - Role redo
+# Gear-start - Role redo
+#  - !type:DepartmentTimeRequirement
+#    department: Science
+#    time: 10h
+#  - !type:DepartmentTimeRequirement
+#    department: Engineering
+#    time: 10h
+#  - !type:DepartmentTimeRequirement
+#    department: Medical
+#    time: 10h
+#  - !type:DepartmentTimeRequirement
+#    department: Civilian
+#    time: 10h
+# Gear-end - Role redo
   setPreference: false
   startingGear: ERTLeaderGearEVA
   icon: "JobIconERTLeader"

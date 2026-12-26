@@ -12,12 +12,14 @@
       time: 10h
     - !type:OverallPlaytimeRequirement
       time: 20h
-    - !type:TraitsRequirement # Starlight
-      traits:
-        - Iterator
-        - Muted
-        - Blindness
-      inverted: true
+# Gear-start - Role redo
+#    - !type:TraitsRequirement # Starlight
+#      traits:
+#        - Iterator
+#        - Muted
+#        - Blindness
+#      inverted: true
+# Gear-end - Role redo
   weight: 10
   startingGear: HoSGear
   icon: "JobIconHeadOfSecurity"

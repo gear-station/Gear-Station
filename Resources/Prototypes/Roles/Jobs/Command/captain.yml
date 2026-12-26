@@ -6,17 +6,19 @@
   requirements:
     - !type:DepartmentTimeRequirement
       department: Command
-      time: 10h # Zirco
+      time: 15h # Gear - Role redo
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 10h # Zirco
+      time: 15h # Gear - Role redo
     - !type:OverallPlaytimeRequirement
       time: 50h # Starlight
-    - !type:TraitsRequirement # Starlight
-      traits:
-        - Iterator
-        - Muted
-      inverted: true
+# Gear-start - Role redo
+#    - !type:TraitsRequirement # Starlight
+#      traits:
+#        - Iterator
+#        - Muted
+#      inverted: true
+# Gear-end - Role redo
   weight: 20
   startingGear: CaptainGear
   icon: "JobIconCaptain"
