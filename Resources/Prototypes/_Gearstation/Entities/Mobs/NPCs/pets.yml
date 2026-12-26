@@ -10,13 +10,11 @@
     - map: ["enum.DamageStateVisualLayers.Base"]
       sprite: _Gearstation/Mobs/Pets/Spot.rsi
       state: spot
-
     - map: ["enum.HumanoidVisualLayers.Handcuffs"]
       color: "#ffffff"
       sprite: Objects/Misc/handcuffs.rsi
       state: body-overlay-2
       visible: false
-
   - type: Appearance
   - type: GenericVisualizer
     visuals:
@@ -24,11 +22,9 @@
         enum.DamageStateVisualLayers.Base:
           True: { state: spot-rest }
           False: { state: spot }
- 
   - type: MovementSpeedModifier
     baseWalkSpeed: 2
     baseSprintSpeed: 4
-  
   - type: DamageStateVisuals
     states:
       Alive:
@@ -37,7 +33,6 @@
         Base: spot-dead
       Dead:
         Base: spot-dead
-
   - type: LanguageKnowledge
     speaks:
     - Draconic
@@ -46,36 +41,30 @@
     - GalacticCommon
     - Moffic
     - Draconic
-  
   - type: MobThresholds
     thresholds:
       0: Alive
       100: Critical
       200: Dead
-      
   - type: Bloodstream
     bloodReferenceSolution:
       reagents:
       - ReagentId: Blood
         Quantity: 100
-
   - type: UserInterface
     interfaces:
       enum.StrippingUiKey.Key:
         type: StrippableBoundUserInterface
       enum.StorageUiKey.Key:
-        type: StorageBoundUserInterface
-        
+        type: StorageBoundUserInterface 
   - type: InteractionPopup
     successChance: 0.8
     interactSuccessString: petting-success-generic
     interactFailureString: petting-failure-generic
     interactSuccessSpawn: EffectHearts
-
   - type: Inventory
     speciesId: spot
     templateId: spot
-
   - type: Buckle
   - type: Blindable
   - type: Emoting
@@ -90,11 +79,9 @@
   - type: Puller
   - type: Stripping
   - type: InventorySlots
-
   - type: Body
     prototype: SpotBody
     requiredLegs: 1
-
   - type: ComplexInteraction
   - type: CanEnterCryostorage
   - type: JobStatus
@@ -127,7 +114,6 @@
       - feet
     feet:
       part: FeetAnimal
-
 - type: entity
   parent: PartAnimal
   id: SpotMaw
@@ -140,7 +126,6 @@
   - type: BodyPart
     partType: Hand
     symmetry: None
-
 - type: inventoryTemplate
   id: spot
   slots:
@@ -153,7 +138,6 @@
     whitelist:
       tags:
       - PetWearable
-
   - name: suitstorage
     slotTexture: suit_storage
     slotFlags: SUITSTORAGE
@@ -164,7 +148,6 @@
     whitelist:
       components:
       - GasTank
-
   - name: ears
     slotTexture: ears
     slotFlags: EARS
@@ -172,7 +155,6 @@
     uiWindowPos: 2,2
     strippingWindowPos: 2,0
     displayName: Ears
-
   - name: back
     slotTexture: back
     fullTextureName: template_small
@@ -182,7 +164,6 @@
     uiWindowPos: 3,0
     strippingWindowPos: 0,5
     displayName: Back
-
   - name: id
     slotTexture: collar
     fullTextureName: template_small
