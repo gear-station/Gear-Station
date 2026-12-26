@@ -200,5 +200,12 @@ Entries:
   id: 6301
   time: '2026-12-26T19:01:29.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/63
+- author: Compilatron
+  changes:
+  - message: Added Frezon Station.
+    type: Add
+  id: 5601
+  time: '2026-12-26T19:15:29.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/56
 Order: -1
 
