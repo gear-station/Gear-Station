@@ -7,7 +7,7 @@
     - eventdiet
   name: eventlight-title
   description: eventlight-description
-  minPlayers: 5
+  minPlayers: 1 # Gear - lowpop gamemodes
   showInVote: false
   rules:
     - SpaceTrafficControlEventScheduler
@@ -71,7 +71,7 @@
   name: vampire-gamemode-title
   description: vampire-gamemode-description
   showInVote: True
-  minPlayers: 20
+  minPlayers: 10 # Gear - lowpop gamemodes
   rules:
   - Vampire
   - SubGamemodesRuleNoVampires
@@ -90,7 +90,7 @@
   name: changeling-gamemode-title
   description: changeling-gamemode-description
   showInVote: false
-  minPlayers: 20
+  minPlayers: 15 # Gear - lowpop gamemodes
   rules:
     - SLChangeling
     - SLChangelingLess
@@ -108,7 +108,7 @@
   name: traitorling-title
   description: traitorling-description
   showInVote: true
-  minPlayers: 20
+  minPlayers: 15 # Gear - lowpop gamemodes
   rules:
     - SLChangeling
     - Traitor
@@ -130,7 +130,7 @@
   name: vamptraitorling-title
   description: vamptraitorling-description
   showInVote: true
-  minPlayers: 25
+  minPlayers: 20 # Gear - lowpop gamemodes
   rules:
     - SLChangelingLess
     - TraitorLess
@@ -149,7 +149,7 @@
   - allnt
   - allexceptroundenders
   name: all-at-once-except-zombieteors-title
-  minPlayers: 60
+  minPlayers: 45 # Gear - lowpop gamemodes
   description: all-at-once-except-zombieteors-description
   showInVote: false
   rules:
@@ -184,7 +184,7 @@
   name: aller-at-once-except-zombieteors-title
   description: aller-at-once-except-zombieteors-description
   showInVote: false #Please god dont do this
-  minPlayers: 60
+  minPlayers: 45 # Gear - lowpop gamemodes
   rules:
     - Nukeops
     - Traitor
@@ -222,7 +222,7 @@
     - cosmic
   name: cosmiccult-title
   description: cosmiccult-description
-  minPlayers: 20
+  minPlayers: 15 # Gear - lowpop gamemodes
   showInVote: true
   rules:
     - CosmicCult
@@ -244,7 +244,7 @@
   name: terrorspiders-gamemode-title
   description: terrorspiders-gamemode-description
   showInVote: True
-  minPlayers: 50
+  minPlayers: 35 # Gear - lowpop gamemodes
   rules:
   - TerrorSpidersSpawn
   - SubGamemodesRuleNoChangelings
@@ -265,7 +265,7 @@
   name: dynamic-title
   showInVote: false # admin-only for now until we fix some bugs
   description: dynamic-description
-  minPlayers: 20
+  minPlayers: 1 # Gear - lowpop gamemodes
   voteCooldown: 0 # This one actually can roll back to back.
   rules:
   - SLDynamicRuleLP

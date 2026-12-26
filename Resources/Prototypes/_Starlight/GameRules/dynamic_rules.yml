@@ -376,7 +376,7 @@
   id: SLDynamicRuleLP
   components:
   - type: GameRule
-    minPlayers: 20
+    minPlayers: 1 # Gear - lowpop gamemodes
   - type: DynamicRule
     startingBudgetMin: 200 # Beta can have a lower threshold.
     startingBudgetMax: 400
@@ -403,7 +403,7 @@
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
           - !type:PlayerCountCondition
-            min: 15
+            min: 10 # Gear - lowpop gamemodes
         - id: DynamicKesslerSyndromeEventScheduler
           weight: 1
           conditions:
@@ -501,7 +501,7 @@
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
           - !type:PlayerCountCondition
-            min: 5
+            min: 1 # Gear - lowpop gamemodes
         - id: BloodBound
           prob: 0.2
           conditions:
@@ -515,18 +515,22 @@
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
           - !type:PlayerCountCondition
-            min: 20
+            min: 15 # Gear - lowpop gamemodes
         - id: SiliconLiberation
           prob: 0.15
           conditions:
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
           - !type:PlayerCountCondition
-            min: 5
+            min: 1 # Gear - lowpop gamemodes
         - id: SubWizard
           prob: 0.05
           conditions:
           - !type:HasBudgetCondition
+          # Gear start - lowpop gamemodes
+          - !type:PlayerCountCondition
+            min: 20
+          # Gear end - lowpop gamemodes
           - !type:MaxRuleOccurenceCondition
           - !type:MutuallyExclusiveRuleCondition
             rules:
@@ -548,7 +552,7 @@
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
           - !type:PlayerCountCondition
-            min: 5
+            min: 1 # Gear - lowpop gamemodes
         - id: VampireLess
           weight: 6
           prob: 0.40
@@ -625,7 +629,7 @@
             rules:
             - SLChangeling # Don't double changelings
           - !type:PlayerCountCondition
-            min: 20
+            min: 15 # Gear - lowpop gamemodes
         - id: SiliconLiberation
           weight: 8
           prob: 0.50
@@ -633,12 +637,16 @@
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
           - !type:PlayerCountCondition
-            min: 5
+            min: 1 # Gear - lowpop gamemodes
         - id: SubWizard
           weight: 5
           prob: 0.50
           conditions:
           - !type:HasBudgetCondition
+          # Gear start - lowpop gamemodes
+          - !type:PlayerCountCondition
+            min: 20
+          # Gear end - lowpop gamemodes
           - !type:MaxRuleOccurenceCondition
           - !type:MutuallyExclusiveRuleCondition
             rules:
@@ -710,6 +718,10 @@
           prob: 0.85
           conditions:
           - !type:HasBudgetCondition
+          # Gear start - lowpop gamemodes
+          - !type:PlayerCountCondition
+            min: 20
+          # Gear end - lowpop gamemodes
           - !type:MutuallyExclusiveRuleCondition
             rules:
             - Zombie # Wizards don't lose their abilities in Zombie games, so they can't be allowed together
