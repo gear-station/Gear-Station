@@ -184,5 +184,12 @@ Entries:
   id: 6201
   time: '2026-12-24T16:38:21.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/62
+- author: '[DrsCat]'
+  changes:
+  - message: Game modes now roll better for lowpop.
+    type: Tweak
+  id: 6501
+  time: '2026-12-26T18:45:23.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/65
 Order: -1
 
