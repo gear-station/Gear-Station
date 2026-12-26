@@ -191,5 +191,14 @@ Entries:
   id: 6501
   time: '2026-12-26T18:45:23.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/65
+- author: '[DrsCat]'
+  changes:
+  - message: Hours requirements lowered.
+    type: Tweak
+  - message: Min players needed for NT roles.
+    type: Add
+  id: 6301
+  time: '2026-12-26T19:01:29.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/63
 Order: -1
 
