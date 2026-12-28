@@ -1,8 +1,0 @@
-- type: entity
-  parent: MothroachCube
-  id: MothroachCubeBar
-  name: bar mothroach cube
-  components:
-  - type: Rehydratable
-    possibleSpawns:
-    - MobMothroachBar

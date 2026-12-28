@@ -18,7 +18,6 @@
     - !type:GroupSelector
       weight: 0.5
       children:
-      - id: MobMothroachBar
       - id: MobMothroachRosy
       - id: MobMothroachDeathshead
       - id: MobMothroachMechroach
