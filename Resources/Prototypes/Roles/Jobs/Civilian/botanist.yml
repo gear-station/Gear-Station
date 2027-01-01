@@ -22,7 +22,7 @@
   id: BotanistGear
   equipment:
     #shoes: ClothingShoesColorBrown 🌟Starlight🌟
-    id: BotanistPDA
+    #id: BotanistPDA # Gear - more title pdas
     ears: ClothingHeadsetService
     belt: ClothingBeltPlantFilled
   #storage:

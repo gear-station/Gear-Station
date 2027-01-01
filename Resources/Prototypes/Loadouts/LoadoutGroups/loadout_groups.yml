@@ -1244,6 +1244,7 @@
   loadouts:
     - AtmosPDA
     - SeniorAtmosPDA # Starlight
+    - FirefighterPDA # Gear - more title pdas
 
 #- type: loadoutGroup
 #  id: AtmosphericTechnicianJobTrinkets
@@ -1400,6 +1401,9 @@
   loadouts:
   - ScientistPDA
   - SeniorResearcherPDA
+  - XenoarcheologistPDA # Gear - more title pdas
+  - XenobiologistPDA # Gear - more title pdas
+  - LabTechPDA # Gear - more title pdas
 
 #- type: loadoutGroup
 #  id: ScientistJobTrinkets

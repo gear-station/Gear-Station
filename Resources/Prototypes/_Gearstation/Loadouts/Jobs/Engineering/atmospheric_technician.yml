@@ -1,0 +1,4 @@
+- type: loadout
+  id: FirefighterPDA
+  equipment:
+    id: FirefighterPDA

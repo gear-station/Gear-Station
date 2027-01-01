@@ -4,3 +4,56 @@
   loadouts:
   - BartenderPDA
   - MixologistPDA
+
+- type: loadoutGroup
+  id: CaptainPDA
+  name: loadout-group-captain-id
+  loadouts:
+  - CaptainPDA
+  - COPDA
+  - OverseerPDA
+
+- type: loadoutGroup
+  id: HoPPDA
+  name: loadout-group-hop-id
+  loadouts:
+  - HoPPDA
+  - XOPDA
+  - HDPDA
+
+- type: loadoutGroup
+  id: DetectivePDA
+  name: loadout-group-detective-id
+  loadouts:
+  - DetectivePDA
+  - InspectorPDA
+
+- type: loadoutGroup
+  id: ServiceWorkerPDA
+  name: loadout-group-service-worker-id
+  loadouts:
+  - ServiceWorkerPDA
+  - CoffeeRunnerPDA
+
+- type: loadoutGroup
+  id: BotanistPDA
+  name: loadout-group-botanist-id
+  loadouts:
+  - BotanistPDA
+  - HydroponicsTechPDA
+  - HorticulturistPDA
+
+- type: loadoutGroup
+  id: JanitorPDA
+  name: loadout-group-janitor-id
+  loadouts:
+  - JanitorPDA
+  - CustodianPDA
+  - SanitationSpecialistPDA
+
+- type: loadoutGroup
+  id: AssistantPDA
+  name: loadout-group-assistant-id
+  loadouts:
+  - AssistantPDA
+  - OffDutyCrewPDA

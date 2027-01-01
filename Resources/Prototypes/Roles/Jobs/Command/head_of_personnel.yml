@@ -73,7 +73,7 @@
   id: HoPGear
   equipment:
     #shoes: ClothingShoesColorBrown # 🌟Starlight🌟
-    id: HoPPDA
+    #id: HoPPDA # Gear - more title pdas
     gloves: ClothingHandsGlovesHop
     ears: ClothingHeadsetHoP
     belt: BoxFolderClipboardThreePapers

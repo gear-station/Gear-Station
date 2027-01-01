@@ -1,0 +1,17 @@
+- type: loadout
+  id: JanitorPDA
+  equipment:
+    id: JanitorPDA
+
+- type: loadout
+  id: CustodianPDA
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: SeniorJanitorial
+  equipment:
+    id: CustodianPDA
+
+- type: loadout
+  id: SanitationSpecialistPDA
+  equipment:
+    id: SanitationSpecialistPDA

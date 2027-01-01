@@ -1,0 +1,14 @@
+- type: loadout
+  id: XenobiologistPDA
+  equipment:
+    id: XenobiologistPDA
+
+- type: loadout
+  id: XenoarcheologistPDA
+  equipment:
+    id: XenoarcheologistPDA
+
+- type: loadout
+  id: LabTechPDA
+  equipment:
+    id: LabTechPDA

@@ -24,7 +24,7 @@
   id: ServiceWorkerGear
   equipment:
     #shoes: ClothingShoesColorBlack # 🌟Starlight🌟
-    id: ServiceWorkerPDA
+    #id: ServiceWorkerPDA # Gear - more title pdas
     ears: ClothingHeadsetService
   #storage:
     #back:
