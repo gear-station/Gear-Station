@@ -13,7 +13,7 @@
   - StarlightMing
   - StarlightOasis
   - StarlightOrwell
-  - StarlightReach
+  #- StarlightReach # Gear - remove reach
   - StarlightRefinery
   - StarlightSaltern
   - StarlightSepultum
@@ -29,4 +29,4 @@
   - StarlightSpaceMall
   - StarlightSerpentcrest
   - StarlightDownpour
-  - Frezon # GearStation - Frezon Relay
+  - Frezon # Gear - Frezon Relay
