@@ -1,0 +1,9 @@
+- type: loadout
+  id: ServiceWorkerPDA
+  equipment:
+    id: ServiceWorkerPDA
+
+- type: loadout
+  id: CoffeeRunnerPDA
+  equipment:
+    id: CoffeeRunnerPDA

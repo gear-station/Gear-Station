@@ -166,6 +166,7 @@
   loadouts:
   - MedicalDoctorPDA
   - SeniorPhysicianPDA
+  - NursePDA # Gear - more title pdas
 
 #- type: loadoutGroup
 #  id: MedicalDoctorJobTrinkets

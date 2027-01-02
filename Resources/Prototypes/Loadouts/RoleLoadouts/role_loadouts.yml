@@ -11,6 +11,7 @@
   - InsulsCaptain # Starlight
   - CaptainEyewear
   - SurvivalExtended
+  - CaptainPDA # Gear - more title pdas
   - Trinkets
   - Scarves # Starlight
   - Pins # Starlight
@@ -28,6 +29,7 @@
   - HoPBackpack
   - HoPOuterClothing
   - HoPShoes # 🌟Starlight🌟
+  - HoPPDA # Gear - more title pdas
   - Glasses
   - Survival
   - Trinkets
@@ -66,6 +68,7 @@
   - AssistantShoes
   - AssistantGlasses #starlight
   - AssistantHead #starlight
+  - AssistantPDA # Gear - more title pdas
   - Survival
   - Trinkets
   - Scarves # Starlight
@@ -101,6 +104,7 @@
   - ServiceWorkerJumpsuit # Starlight
   - CommonBackpack
   - CivilianShoes # 🌟Starlight🌟
+  - ServiceWorkerPDA # Gear - more title pdas
   - Glasses
   - Survival
   - Trinkets
@@ -194,6 +198,7 @@
   - CommonBackpack
   - JanitorOuterClothing
   - JanitorNeck # Starlight
+  - JanitorPDA # Gear - more title pdas
   - Glasses
   - Survival
   - Trinkets
@@ -212,6 +217,7 @@
   - BotanistBackpack
   - BotanistOuterClothing
   - CivilianShoes
+  - BotanistPDA # Gear - more title pdas
   - Glasses
   - Survival
   - Trinkets
@@ -552,6 +558,7 @@
   - SecurityGloves # Starlight
   - DetectiveShoes # 🌟Starlight🌟
   - SurvivalExtended # Starlight
+  - DetectivePDA # Gear - more title pdas
   - Trinkets
   - Scarves # Starlight
   - Pins # Starlight

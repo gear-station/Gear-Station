@@ -20,3 +20,147 @@
     state: pda-mixologist
   - type: RenameId
     value: job-name-mixologist
+
+- type: entity
+  parent: JanitorPDA
+  id: CustodianPDA
+  name: custodian PDA
+  description: Who took my cart?
+  components:
+  - type: RenameId
+    value: job-name-custodian
+
+- type: entity
+  parent: CaptainPDA
+  id: COPDA
+  name: commanding officer PDA
+  description: Sir, yes, sir!
+  components:
+  - type: RenameId
+    value: job-name-co
+
+- type: entity
+  parent: CaptainPDA
+  id: OverseerPDA
+  name: overseer PDA
+  description: Ahh, you're here. Good. We've got a problem. A big one.
+  components:
+  - type: RenameId
+    value: job-name-overseer
+
+- type: entity
+  parent: HoPPDA
+  id: XOPDA
+  name: executive officer PDA
+  description: Using it requires filling out a form.
+  components:
+  - type: RenameId
+    value: job-name-xo
+
+- type: entity
+  parent: HoPPDA
+  id: HDPDA
+  name: hospitality director PDA
+  description: Despite the acronym, its screen is only 600 pixels across.
+  components:
+  - type: RenameId
+    value: job-name-hd
+
+- type: entity
+  parent: DetectivePDA
+  id: InspectorPDA
+  name: inspector PDA
+  description: Doors and corners, kid. That's where they get you.
+  components:
+  - type: RenameId
+    value: job-name-inspector
+
+- type: entity
+  parent: MedicalPDA
+  id: NursePDA
+  name: nurse PDA
+  description: I'm technically a doctor, you know.
+  components:
+  - type: RenameId
+    value: job-name-nurse
+
+- type: entity
+  parent: AtmosPDA
+  id: FirefighterPDA
+  name: firefighter PDA
+  description: May spark on occasion.
+  components:
+  - type: RenameId
+    value: job-name-firefighter
+
+- type: entity
+  parent: SciencePDA
+  id: XenoarcheologistPDA
+  name: xenoarcheologist PDA
+  description: It has sustained every type of damage possible. Including emotional, when it was temporarily made sentient.
+  components:
+  - type: RenameId
+    value: job-name-xenoarcheologist
+
+- type: entity
+  parent: SciencePDA
+  id: XenobiologistPDA
+  name: xenobiologist PDA
+  description: It's covered in slime.
+  components:
+  - type: RenameId
+    value: job-name-xenobiologist
+
+- type: entity
+  parent: SciencePDA
+  id: LabTechPDA
+  name: laboratory technician PDA
+  description: Nerd squared!
+  components:
+  - type: RenameId
+    value: job-name-labtech
+
+- type: entity
+  parent: ServiceWorkerPDA
+  id: CoffeeRunnerPDA
+  name: coffee runner PDA
+  description: Somehow covered in coffee stains.
+  components:
+  - type: RenameId
+    value: job-name-coffeerunner
+
+- type: entity
+  parent: BotanistPDA
+  id: HydroponicsTechPDA
+  name: hydroponics technician PDA
+  description: No hydraulics included.
+  components:
+  - type: RenameId
+    value: job-name-hydroponics-tech
+
+- type: entity
+  parent: BotanistPDA
+  id: HorticulturistPDA
+  name: horticulturist PDA
+  description: Erm, it's actually horticulture, not botany.
+  components:
+  - type: RenameId
+    value: job-name-horticulturist
+
+- type: entity
+  parent: JanitorPDA
+  id: SanitationSpecialistPDA
+  name: sanitation specialist PDA
+  description: I'm not JUST a janitor.
+  components:
+  - type: RenameId
+    value: job-name-sanitation-specialist
+
+- type: entity
+  parent: AssistantPDA
+  id: OffDutyCrewPDA
+  name: off-duty crew PDA
+  description: I'm not a tourist, I live here!
+  components:
+  - type: RenameId
+    value: job-name-off-duty-crew

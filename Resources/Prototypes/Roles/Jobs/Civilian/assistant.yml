@@ -25,7 +25,7 @@
 - type: startingGear
   id: AssistantGear
   equipment:
-    id: AssistantPDA
+    #id: AssistantPDA # Gear - more title pdas
     ears: ClothingHeadsetAssistant
   #storage:
     #back:

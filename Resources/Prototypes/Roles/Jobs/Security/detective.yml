@@ -25,7 +25,7 @@
 - type: startingGear
   id: DetectiveGear
   equipment:
-    id: DetectivePDA
+    #id: DetectivePDA # Gear - more title pdas
     ears: ClothingHeadsetDetective # Starlight
     # belt: ClothingBeltHolsterFilled # Starlight, removed to allow Detective to choose their sidearm
   storage:

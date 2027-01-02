@@ -1,0 +1,9 @@
+- type: loadout
+  id: DetectivePDA
+  equipment:
+    id: DetectivePDA
+
+- type: loadout
+  id: InspectorPDA
+  equipment:
+    id: InspectorPDA

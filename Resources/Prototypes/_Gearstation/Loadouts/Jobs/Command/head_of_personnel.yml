@@ -1,0 +1,14 @@
+- type: loadout
+  id: HoPPDA
+  equipment:
+    id: HoPPDA
+
+- type: loadout
+  id: XOPDA
+  equipment:
+    id: XOPDA
+
+- type: loadout
+  id: HDPDA
+  equipment:
+    id: HDPDA

@@ -19,7 +19,7 @@
   id: JanitorGear
   equipment:
     shoes: ClothingShoesGaloshes
-    id: JanitorPDA
+    #id: JanitorPDA # Gear - more title pdas
     ears: ClothingHeadsetService
     belt: ClothingBeltJanitorFilled
   #storage:

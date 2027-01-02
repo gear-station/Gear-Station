@@ -1,0 +1,14 @@
+- type: loadout
+  id: BotanistPDA
+  equipment:
+    id: BotanistPDA
+
+- type: loadout
+  id: HydroponicsTechPDA
+  equipment:
+    id: HydroponicsTechPDA
+
+- type: loadout
+  id: HorticulturistPDA
+  equipment:
+    id: HorticulturistPDA
