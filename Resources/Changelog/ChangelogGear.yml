@@ -267,5 +267,12 @@ Entries:
   id: 7401
   time: '2026-12-31T17:22:07.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/74
+- author: malyhob
+  changes:
+  - message: Removed Reach from the map pool.
+    type: Remove
+  id: 7601
+  time: '2027-01-02T01:29:48.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/76
 Order: -1
 
