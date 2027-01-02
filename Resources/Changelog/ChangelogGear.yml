@@ -274,5 +274,12 @@ Entries:
   id: 7601
   time: '2027-01-02T01:29:48.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/76
+- author: malyhob
+  changes:
+  - message: Added 16 new variants of PDA (titles) for various roles.
+    type: Add
+  id: 7701
+  time: '2027-01-02T13:01:03.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/77
 Order: -1
 
