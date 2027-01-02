@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Made by Tofi-Toffee",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "icon"
+        },
+        {
+            "name": "spot",
+            "directions": 4
+        },
+        {
+            "name": "spot-rest",
+            "directions": 4
+        },
+        {
+            "name": "spot-dead"
+        }
+    ]
+}
